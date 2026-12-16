@@ -6,7 +6,7 @@ I'm **Munso Bwalya**, a **Computer Science and Mathematics** senior at **Virgini
 
 I use machine learning and simulation to understand real problems, especially **cancer and human disease**. I'm more interested in figuring out how something works than in shipping a product.
 
-Right now I'm also helping look for protein mutations that could make **glowing mushrooms** glow brighter. Yes, really.
+
 
 ## 🧪 Tech Stack
 
@@ -24,8 +24,8 @@ Right now I'm also helping look for protein mutations that could make **glowing 
 ## 🌱 Currently
 
 - Building a tumor growth model in Python, from scratch
-- Finishing my senior project on retinal images
-- Looking for research jobs starting summer 2027
+- Using CNNs for detection of Venous Beading on retinal images
+
 
 ## 💌 Contact
 
